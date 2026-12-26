@@ -1,0 +1,13 @@
+{
+  "maxPlayers": 8,
+  "slots": [
+    { "id": "p1", "label": "P1", "name": "P1 あか", "color": "#e63946" },
+    { "id": "p2", "label": "P2", "name": "P2 あお", "color": "#1d6fd6" },
+    { "id": "p3", "label": "P3", "name": "P3 みどり", "color": "#1f9d55" },
+    { "id": "p4", "label": "P4", "name": "P4 きいろ", "color": "#d99a00" },
+    { "id": "p5", "label": "P5", "name": "P5 むらさき", "color": "#7c3aed" },
+    { "id": "p6", "label": "P6", "name": "P6 オレンジ", "color": "#ea580c" },
+    { "id": "p7", "label": "P7", "name": "P7 ピンク", "color": "#db2777" },
+    { "id": "p8", "label": "P8", "name": "P8 シアン", "color": "#0891b2" }
+  ]
+}

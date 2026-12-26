@@ -1,0 +1,190 @@
+{
+  "properties": [
+    { "id": "fk_prop_mojiko_01", "name": "赤レンガ焼きカレー屋", "stationId": "fk_mojiko", "category": "food", "price": 500, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "fk_prop_mojiko_02", "name": "海峡レトロ展望カフェ", "stationId": "fk_mojiko", "category": "tourism", "price": 1200, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "fk_prop_mojiko_03", "name": "みなと洋菓子店", "stationId": "fk_mojiko", "category": "food", "price": 800, "baseYieldRate": 0.3, "maxLevel": 3 },
+
+    { "id": "fk_prop_kokura_01", "name": "市場の焼うどん屋", "stationId": "fk_kokura", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "fk_prop_kokura_02", "name": "お城まえ商業ビル", "stationId": "fk_kokura", "category": "commerce", "price": 3000, "baseYieldRate": 0.15, "maxLevel": 3 },
+    { "id": "fk_prop_kokura_03", "name": "北九州モノづくり工場", "stationId": "fk_kokura", "category": "industry", "price": 4500, "baseYieldRate": 0.12, "maxLevel": 3 },
+
+    { "id": "fk_prop_yahata_01", "name": "鉄なべぎょうざ屋", "stationId": "fk_yahata", "category": "food", "price": 300, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "fk_prop_yahata_02", "name": "近代れんが製鉄ミュージアム", "stationId": "fk_yahata", "category": "culture", "price": 1800, "baseYieldRate": 0.18, "maxLevel": 3 },
+
+    { "id": "fk_prop_yukuhashi_01", "name": "豊前みそ工場", "stationId": "fk_yukuhashi", "category": "food", "price": 400, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "fk_prop_yukuhashi_02", "name": "周防灘フルーツ農園", "stationId": "fk_yukuhashi", "category": "agriculture", "price": 900, "baseYieldRate": 0.25, "maxLevel": 3 },
+
+    { "id": "fk_prop_iizuka_01", "name": "筑豊ひよこまんじゅう屋", "stationId": "fk_iizuka", "category": "food", "price": 500, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "fk_prop_iizuka_02", "name": "からくり芝居小屋", "stationId": "fk_iizuka", "category": "culture", "price": 1100, "baseYieldRate": 0.22, "maxLevel": 3 },
+
+    { "id": "fk_prop_hakata_01", "name": "屋台とんこつラーメン", "stationId": "fk_hakata", "category": "food", "price": 300, "baseYieldRate": 0.6, "maxLevel": 3 },
+    { "id": "fk_prop_hakata_02", "name": "辛子めんたい工房", "stationId": "fk_hakata", "category": "food", "price": 1500, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "fk_prop_hakata_03", "name": "博多駅前ショッピングモール", "stationId": "fk_hakata", "category": "commerce", "price": 5000, "baseYieldRate": 0.15, "maxLevel": 3 },
+    { "id": "fk_prop_hakata_04", "name": "キャナル水辺ホテル", "stationId": "fk_hakata", "category": "tourism", "price": 3800, "baseYieldRate": 0.18, "maxLevel": 3 },
+
+    { "id": "fk_prop_itoshima_01", "name": "海辺のシーサイドカフェ", "stationId": "fk_itoshima", "category": "food", "price": 700, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "fk_prop_itoshima_02", "name": "玄界灘かき小屋", "stationId": "fk_itoshima", "category": "food", "price": 600, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "fk_prop_itoshima_03", "name": "夕日みえるリゾート荘", "stationId": "fk_itoshima", "category": "tourism", "price": 2200, "baseYieldRate": 0.2, "maxLevel": 3 },
+
+    { "id": "fk_prop_dazaifu_01", "name": "うめの枝もち本舗", "stationId": "fk_dazaifu", "category": "food", "price": 300, "baseYieldRate": 0.6, "maxLevel": 3 },
+    { "id": "fk_prop_dazaifu_02", "name": "参道おみやげ処", "stationId": "fk_dazaifu", "category": "commerce", "price": 1000, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "fk_prop_dazaifu_03", "name": "学問の里ガーデン", "stationId": "fk_dazaifu", "category": "tourism", "price": 2000, "baseYieldRate": 0.18, "maxLevel": 3 },
+
+    { "id": "fk_prop_kurume_01", "name": "久留米こってりラーメン", "stationId": "fk_kurume", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "fk_prop_kurume_02", "name": "筑後フルーツいちば", "stationId": "fk_kurume", "category": "agriculture", "price": 900, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "fk_prop_kurume_03", "name": "くつ・ゴム製作所", "stationId": "fk_kurume", "category": "industry", "price": 2500, "baseYieldRate": 0.16, "maxLevel": 3 },
+
+    { "id": "fk_prop_yanagawa_01", "name": "お堀めぐり舟宿", "stationId": "fk_yanagawa", "category": "tourism", "price": 800, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "fk_prop_yanagawa_02", "name": "うなぎせいろ蒸し屋", "stationId": "fk_yanagawa", "category": "food", "price": 1100, "baseYieldRate": 0.3, "maxLevel": 3 },
+
+    { "id": "fk_prop_yame_01", "name": "八女あまおう農園", "stationId": "fk_yame", "category": "agriculture", "price": 600, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "fk_prop_yame_02", "name": "山あい玉露茶園", "stationId": "fk_yame", "category": "agriculture", "price": 1400, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "fk_prop_yame_03", "name": "手すき和紙ギャラリー", "stationId": "fk_yame", "category": "culture", "price": 900, "baseYieldRate": 0.24, "maxLevel": 3 },
+
+    { "id": "fk_prop_omuta_01", "name": "お好みダゴ焼き店", "stationId": "fk_omuta", "category": "food", "price": 300, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "fk_prop_omuta_02", "name": "有明海のり養殖場", "stationId": "fk_omuta", "category": "agriculture", "price": 1200, "baseYieldRate": 0.26, "maxLevel": 3 },
+
+    { "id": "sg_prop_karatsu_01", "name": "よぶこイカ活き造り屋", "stationId": "sg_karatsu", "category": "food", "price": 600, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "sg_prop_karatsu_02", "name": "松原シーサイド旅館", "stationId": "sg_karatsu", "category": "tourism", "price": 1800, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "sg_prop_karatsu_03", "name": "唐津やきもの工房", "stationId": "sg_karatsu", "category": "culture", "price": 1000, "baseYieldRate": 0.28, "maxLevel": 3 },
+
+    { "id": "sg_prop_imari_01", "name": "伊万里ぎゅう焼肉店", "stationId": "sg_imari", "category": "food", "price": 700, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "sg_prop_imari_02", "name": "山あい陶磁器ギャラリー", "stationId": "sg_imari", "category": "culture", "price": 1200, "baseYieldRate": 0.24, "maxLevel": 3 },
+
+    { "id": "sg_prop_arita_01", "name": "白磁うつわ窯元", "stationId": "sg_arita", "category": "industry", "price": 1100, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "sg_prop_arita_02", "name": "焼カレー喫茶店", "stationId": "sg_arita", "category": "food", "price": 400, "baseYieldRate": 0.45, "maxLevel": 3 },
+
+    { "id": "sg_prop_ureshino_01", "name": "とろける温泉湯どうふ屋", "stationId": "sg_ureshino", "category": "food", "price": 500, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "sg_prop_ureshino_02", "name": "美肌の湯ホテル", "stationId": "sg_ureshino", "category": "tourism", "price": 2200, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "sg_prop_ureshino_03", "name": "うれしの香り茶園", "stationId": "sg_ureshino", "category": "agriculture", "price": 900, "baseYieldRate": 0.3, "maxLevel": 3 },
+
+    { "id": "sg_prop_takeo_01", "name": "朱塗り門の温泉宿", "stationId": "sg_takeo", "category": "tourism", "price": 1600, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "sg_prop_takeo_02", "name": "ブックカフェ図書館", "stationId": "sg_takeo", "category": "culture", "price": 1400, "baseYieldRate": 0.2, "maxLevel": 3 },
+
+    { "id": "sg_prop_saga_01", "name": "シシリアンごはん店", "stationId": "sg_saga", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "sg_prop_saga_02", "name": "有明のりのり工房", "stationId": "sg_saga", "category": "agriculture", "price": 1100, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "sg_prop_saga_03", "name": "大空バルーン広場", "stationId": "sg_saga", "category": "tourism", "price": 2600, "baseYieldRate": 0.18, "maxLevel": 3 },
+
+    { "id": "sg_prop_tosu_01", "name": "駅前アウトレット広場", "stationId": "sg_tosu", "category": "commerce", "price": 2800, "baseYieldRate": 0.18, "maxLevel": 3 },
+    { "id": "sg_prop_tosu_02", "name": "しゅうまい弁当屋", "stationId": "sg_tosu", "category": "food", "price": 300, "baseYieldRate": 0.55, "maxLevel": 3 },
+
+    { "id": "ot_prop_nakatsu_01", "name": "秘伝からあげ専門店", "stationId": "ot_nakatsu", "category": "food", "price": 400, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "ot_prop_nakatsu_02", "name": "渓谷もみじ公園", "stationId": "ot_nakatsu", "category": "tourism", "price": 1200, "baseYieldRate": 0.24, "maxLevel": 3 },
+
+    { "id": "ot_prop_usa_01", "name": "朱塗りお社みやげ処", "stationId": "ot_usa", "category": "commerce", "price": 900, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "ot_prop_usa_02", "name": "安心ぶどう農園", "stationId": "ot_usa", "category": "agriculture", "price": 1000, "baseYieldRate": 0.28, "maxLevel": 3 },
+
+    { "id": "ot_prop_kitsuki_01", "name": "城下町きもの体験館", "stationId": "ot_kitsuki", "category": "culture", "price": 800, "baseYieldRate": 0.32, "maxLevel": 3 },
+    { "id": "ot_prop_kitsuki_02", "name": "日出かれい料亭", "stationId": "ot_kitsuki", "category": "food", "price": 1200, "baseYieldRate": 0.26, "maxLevel": 3 },
+
+    { "id": "ot_prop_beppu_01", "name": "湯けむり地獄プリン屋", "stationId": "ot_beppu", "category": "food", "price": 500, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "ot_prop_beppu_02", "name": "パノラマ温泉リゾート", "stationId": "ot_beppu", "category": "tourism", "price": 3500, "baseYieldRate": 0.18, "maxLevel": 3 },
+    { "id": "ot_prop_beppu_03", "name": "竹ざいく工芸館", "stationId": "ot_beppu", "category": "culture", "price": 900, "baseYieldRate": 0.26, "maxLevel": 3 },
+
+    { "id": "ot_prop_oita_01", "name": "名物とり天キッチン", "stationId": "ot_oita", "category": "food", "price": 400, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "ot_prop_oita_02", "name": "大分マリン水族館", "stationId": "ot_oita", "category": "tourism", "price": 2800, "baseYieldRate": 0.2, "maxLevel": 3 },
+    { "id": "ot_prop_oita_03", "name": "豊後かぼす出荷場", "stationId": "ot_oita", "category": "agriculture", "price": 1100, "baseYieldRate": 0.28, "maxLevel": 3 },
+
+    { "id": "ot_prop_usuki_01", "name": "臼杵ふぐ料理処", "stationId": "ot_usuki", "category": "food", "price": 1500, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "ot_prop_usuki_02", "name": "老舗みそ・しょうゆ蔵", "stationId": "ot_usuki", "category": "industry", "price": 1300, "baseYieldRate": 0.24, "maxLevel": 3 },
+
+    { "id": "ot_prop_saiki_01", "name": "ぶんご海鮮ずし屋", "stationId": "ot_saiki", "category": "food", "price": 600, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "ot_prop_saiki_02", "name": "リアス湾の養殖場", "stationId": "ot_saiki", "category": "agriculture", "price": 1400, "baseYieldRate": 0.25, "maxLevel": 3 },
+
+    { "id": "ot_prop_yufuin_01", "name": "湯の坪スイーツ通り", "stationId": "ot_yufuin", "category": "food", "price": 800, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "ot_prop_yufuin_02", "name": "霧の湖プレミアム旅館", "stationId": "ot_yufuin", "category": "tourism", "price": 3200, "baseYieldRate": 0.2, "maxLevel": 3 },
+
+    { "id": "ot_prop_hita_01", "name": "パリパリ日田やきそば", "stationId": "ot_hita", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "ot_prop_hita_02", "name": "日田すぎ木工所", "stationId": "ot_hita", "category": "industry", "price": 1600, "baseYieldRate": 0.22, "maxLevel": 3 },
+
+    { "id": "ot_prop_taketa_01", "name": "高原ミルク牧場", "stationId": "ot_taketa", "category": "agriculture", "price": 1000, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "ot_prop_taketa_02", "name": "炭酸泉ひみつの宿", "stationId": "ot_taketa", "category": "tourism", "price": 1800, "baseYieldRate": 0.22, "maxLevel": 3 },
+
+    { "id": "ns_prop_tsushima_01", "name": "国境あなご料理店", "stationId": "ns_tsushima", "category": "food", "price": 600, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "ns_prop_tsushima_02", "name": "ヤマネコ観察ロッジ", "stationId": "ns_tsushima", "category": "tourism", "price": 1500, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "ns_prop_iki_01", "name": "壱岐うにどんぶり屋", "stationId": "ns_iki", "category": "food", "price": 700, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "ns_prop_iki_02", "name": "エメラルド海水浴場", "stationId": "ns_iki", "category": "tourism", "price": 1600, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "ns_prop_sasebo_01", "name": "港町グルメバーガー店", "stationId": "ns_sasebo", "category": "food", "price": 400, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "ns_prop_sasebo_02", "name": "九十九島遊覧クルーズ", "stationId": "ns_sasebo", "category": "tourism", "price": 2400, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "ns_prop_isahaya_01", "name": "湧水うなぎかば焼屋", "stationId": "ns_isahaya", "category": "food", "price": 500, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "ns_prop_isahaya_02", "name": "干拓れんこん畑", "stationId": "ns_isahaya", "category": "agriculture", "price": 900, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "ns_prop_nagasaki_01", "name": "南蛮カステラ本舗", "stationId": "ns_nagasaki", "category": "food", "price": 600, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "ns_prop_nagasaki_02", "name": "ちゃんぽん中華街", "stationId": "ns_nagasaki", "category": "food", "price": 1400, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "ns_prop_nagasaki_03", "name": "稲佐山ロープウェイ", "stationId": "ns_nagasaki", "category": "tourism", "price": 3200, "baseYieldRate": 0.18, "maxLevel": 3 },
+    { "id": "ns_prop_shimabara_01", "name": "湧水かんざらし茶屋", "stationId": "ns_shimabara", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "ns_prop_shimabara_02", "name": "平成火山ミュージアム", "stationId": "ns_shimabara", "category": "culture", "price": 1300, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "ns_prop_goto_01", "name": "つばき油エステ館", "stationId": "ns_goto", "category": "culture", "price": 800, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "ns_prop_goto_02", "name": "五島うどん製麺所", "stationId": "ns_goto", "category": "food", "price": 500, "baseYieldRate": 0.5, "maxLevel": 3 },
+
+    { "id": "km_prop_tamana_01", "name": "たまごラーメン屋", "stationId": "km_tamana", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "km_prop_tamana_02", "name": "みかん丘陵農園", "stationId": "km_tamana", "category": "agriculture", "price": 900, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "km_prop_kumamoto_01", "name": "名物からしれんこん店", "stationId": "km_kumamoto", "category": "food", "price": 500, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "km_prop_kumamoto_02", "name": "桜の城下町モール", "stationId": "km_kumamoto", "category": "commerce", "price": 3400, "baseYieldRate": 0.16, "maxLevel": 3 },
+    { "id": "km_prop_kumamoto_03", "name": "黒石馬刺し郷土料理", "stationId": "km_kumamoto", "category": "food", "price": 1600, "baseYieldRate": 0.26, "maxLevel": 3 },
+    { "id": "km_prop_aso_01", "name": "赤うし丼キッチン", "stationId": "km_aso", "category": "food", "price": 600, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "km_prop_aso_02", "name": "草原パノラマ牧場", "stationId": "km_aso", "category": "tourism", "price": 2200, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "km_prop_amakusa_01", "name": "イルカウォッチング船", "stationId": "km_amakusa", "category": "tourism", "price": 1500, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "km_prop_amakusa_02", "name": "天草しらぬい農園", "stationId": "km_amakusa", "category": "agriculture", "price": 800, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "km_prop_yatsushiro_01", "name": "いぐさ畳クラフト館", "stationId": "km_yatsushiro", "category": "industry", "price": 1200, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "km_prop_yatsushiro_02", "name": "晩白柚ジュース工房", "stationId": "km_yatsushiro", "category": "agriculture", "price": 700, "baseYieldRate": 0.38, "maxLevel": 3 },
+    { "id": "km_prop_hitoyoshi_01", "name": "清流ラフティング基地", "stationId": "km_hitoyoshi", "category": "tourism", "price": 1100, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "km_prop_hitoyoshi_02", "name": "球磨みそ・しょうゆ蔵", "stationId": "km_hitoyoshi", "category": "food", "price": 800, "baseYieldRate": 0.32, "maxLevel": 3 },
+    { "id": "km_prop_minamata_01", "name": "エコパーク展望の丘", "stationId": "km_minamata", "category": "tourism", "price": 1000, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "km_prop_minamata_02", "name": "不知火の塩工房", "stationId": "km_minamata", "category": "industry", "price": 900, "baseYieldRate": 0.3, "maxLevel": 3 },
+
+    { "id": "mz_prop_takachiho_01", "name": "神話の峡谷ボート宿", "stationId": "mz_takachiho", "category": "tourism", "price": 1800, "baseYieldRate": 0.26, "maxLevel": 3 },
+    { "id": "mz_prop_takachiho_02", "name": "山の湧水そうめん屋", "stationId": "mz_takachiho", "category": "food", "price": 500, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "mz_prop_nobeoka_01", "name": "甘酢チキン南蛮発祥店", "stationId": "mz_nobeoka", "category": "food", "price": 400, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "mz_prop_nobeoka_02", "name": "延岡あゆやな漁場", "stationId": "mz_nobeoka", "category": "agriculture", "price": 900, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "mz_prop_hyuga_01", "name": "サーフィンビーチ宿", "stationId": "mz_hyuga", "category": "tourism", "price": 1200, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "mz_prop_hyuga_02", "name": "へべす果汁工房", "stationId": "mz_hyuga", "category": "agriculture", "price": 700, "baseYieldRate": 0.36, "maxLevel": 3 },
+    { "id": "mz_prop_miyazaki_01", "name": "完熟マンゴー園", "stationId": "mz_miyazaki", "category": "agriculture", "price": 1600, "baseYieldRate": 0.32, "maxLevel": 3 },
+    { "id": "mz_prop_miyazaki_02", "name": "炭火地どり専門店", "stationId": "mz_miyazaki", "category": "food", "price": 600, "baseYieldRate": 0.48, "maxLevel": 3 },
+    { "id": "mz_prop_miyazaki_03", "name": "ヤシ並木リゾート", "stationId": "mz_miyazaki", "category": "tourism", "price": 3200, "baseYieldRate": 0.18, "maxLevel": 3 },
+    { "id": "mz_prop_nichinan_01", "name": "日南海岸サンセット館", "stationId": "mz_nichinan", "category": "tourism", "price": 1700, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "mz_prop_nichinan_02", "name": "かつお一本釣り市場", "stationId": "mz_nichinan", "category": "agriculture", "price": 1100, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "mz_prop_miyakonojo_01", "name": "炭火やきにく街道", "stationId": "mz_miyakonojo", "category": "food", "price": 900, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "mz_prop_miyakonojo_02", "name": "盆地クラフト工場", "stationId": "mz_miyakonojo", "category": "industry", "price": 1500, "baseYieldRate": 0.24, "maxLevel": 3 },
+
+    { "id": "kg_prop_sendai_01", "name": "川内きびなご処", "stationId": "kg_sendai", "category": "food", "price": 500, "baseYieldRate": 0.48, "maxLevel": 3 },
+    { "id": "kg_prop_sendai_02", "name": "新緑エコエネルギー館", "stationId": "kg_sendai", "category": "industry", "price": 2400, "baseYieldRate": 0.18, "maxLevel": 3 },
+    { "id": "kg_prop_kagoshima_01", "name": "黒豚しゃぶしゃぶ店", "stationId": "kg_kagoshima", "category": "food", "price": 800, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "kg_prop_kagoshima_02", "name": "ふわふわしろくま本舗", "stationId": "kg_kagoshima", "category": "food", "price": 400, "baseYieldRate": 0.6, "maxLevel": 3 },
+    { "id": "kg_prop_kagoshima_03", "name": "桜島パノラマ展望台", "stationId": "kg_kagoshima", "category": "tourism", "price": 3000, "baseYieldRate": 0.2, "maxLevel": 3 },
+    { "id": "kg_prop_kirishima_01", "name": "霧島高原温泉ホテル", "stationId": "kg_kirishima", "category": "tourism", "price": 2200, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "kg_prop_kirishima_02", "name": "黒酢のつぼ畑", "stationId": "kg_kirishima", "category": "food", "price": 900, "baseYieldRate": 0.32, "maxLevel": 3 },
+    { "id": "kg_prop_ibusuki_01", "name": "あったか砂むし温泉", "stationId": "kg_ibusuki", "category": "tourism", "price": 1800, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "kg_prop_ibusuki_02", "name": "そらまめ農園", "stationId": "kg_ibusuki", "category": "agriculture", "price": 600, "baseYieldRate": 0.4, "maxLevel": 3 },
+    { "id": "kg_prop_kanoya_01", "name": "おおすみ黒牛牧場", "stationId": "kg_kanoya", "category": "agriculture", "price": 1400, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "kg_prop_kanoya_02", "name": "バラの丘ガーデン", "stationId": "kg_kanoya", "category": "tourism", "price": 1000, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "kg_prop_tanegashima_01", "name": "宇宙センター見学館", "stationId": "kg_tanegashima", "category": "culture", "price": 2500, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "kg_prop_tanegashima_02", "name": "あんのう芋スイーツ店", "stationId": "kg_tanegashima", "category": "food", "price": 600, "baseYieldRate": 0.48, "maxLevel": 3 },
+    { "id": "kg_prop_yakushima_01", "name": "太古の森ガイド拠点", "stationId": "kg_yakushima", "category": "tourism", "price": 2200, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "kg_prop_yakushima_02", "name": "たんかんジュース屋", "stationId": "kg_yakushima", "category": "food", "price": 500, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "kg_prop_amami_01", "name": "マングローブカヌー館", "stationId": "kg_amami", "category": "tourism", "price": 1900, "baseYieldRate": 0.28, "maxLevel": 3 },
+    { "id": "kg_prop_amami_02", "name": "黒糖さとうきび工房", "stationId": "kg_amami", "category": "agriculture", "price": 800, "baseYieldRate": 0.38, "maxLevel": 3 },
+
+    { "id": "ok_prop_naha_01", "name": "国際どおりタコス屋", "stationId": "ok_naha", "category": "food", "price": 500, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "ok_prop_naha_02", "name": "琉球ガラス工芸館", "stationId": "ok_naha", "category": "culture", "price": 1600, "baseYieldRate": 0.25, "maxLevel": 3 },
+    { "id": "ok_prop_naha_03", "name": "朱塗りのお城ミュージアム", "stationId": "ok_naha", "category": "tourism", "price": 3800, "baseYieldRate": 0.2, "maxLevel": 3 },
+    { "id": "ok_prop_chatan_01", "name": "サンセットビーチカフェ", "stationId": "ok_chatan", "category": "food", "price": 700, "baseYieldRate": 0.42, "maxLevel": 3 },
+    { "id": "ok_prop_chatan_02", "name": "海辺のアートモール", "stationId": "ok_chatan", "category": "commerce", "price": 2400, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "ok_prop_nago_01", "name": "パイナップルパーク", "stationId": "ok_nago", "category": "tourism", "price": 1500, "baseYieldRate": 0.3, "maxLevel": 3 },
+    { "id": "ok_prop_nago_02", "name": "やんばるソーキそば", "stationId": "ok_nago", "category": "food", "price": 400, "baseYieldRate": 0.55, "maxLevel": 3 },
+    { "id": "ok_prop_motobu_01", "name": "美ら海おおきな水族館", "stationId": "ok_motobu", "category": "tourism", "price": 4200, "baseYieldRate": 0.22, "maxLevel": 3 },
+    { "id": "ok_prop_itoman_01", "name": "さかな市場の海鮮丼", "stationId": "ok_itoman", "category": "food", "price": 600, "baseYieldRate": 0.48, "maxLevel": 3 },
+    { "id": "ok_prop_miyako_01", "name": "ミヤコブルー展望ホテル", "stationId": "ok_miyako", "category": "tourism", "price": 3500, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "ok_prop_miyako_02", "name": "雪みたいな塩ジェラート", "stationId": "ok_miyako", "category": "food", "price": 500, "baseYieldRate": 0.52, "maxLevel": 3 },
+    { "id": "ok_prop_ishigaki_01", "name": "さんご礁グラスボート", "stationId": "ok_ishigaki", "category": "tourism", "price": 2600, "baseYieldRate": 0.26, "maxLevel": 3 },
+    { "id": "ok_prop_ishigaki_02", "name": "八重山そば食堂", "stationId": "ok_ishigaki", "category": "food", "price": 500, "baseYieldRate": 0.55, "maxLevel": 3 },
+
+    { "id": "sg_prop_kashima_01", "name": "有明ガタリンピック広場", "stationId": "sg_kashima", "category": "tourism", "price": 800, "baseYieldRate": 0.35, "maxLevel": 3 },
+    { "id": "sg_prop_kashima_02", "name": "肥前さかぐら通り", "stationId": "sg_kashima", "category": "culture", "price": 1200, "baseYieldRate": 0.26, "maxLevel": 3 },
+    { "id": "ns_prop_omura_01", "name": "大村ずし老舗", "stationId": "ns_omura", "category": "food", "price": 500, "baseYieldRate": 0.45, "maxLevel": 3 },
+    { "id": "ns_prop_omura_02", "name": "大村湾サンセット公園", "stationId": "ns_omura", "category": "tourism", "price": 1300, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "ns_prop_unzen_01", "name": "雲仙ゆけむり温泉宿", "stationId": "ns_unzen", "category": "tourism", "price": 2100, "baseYieldRate": 0.24, "maxLevel": 3 },
+    { "id": "ns_prop_unzen_02", "name": "湯せんぺい焼き処", "stationId": "ns_unzen", "category": "food", "price": 400, "baseYieldRate": 0.5, "maxLevel": 3 },
+    { "id": "ot_prop_kunisaki_01", "name": "国東しいたけ農園", "stationId": "ot_kunisaki", "category": "agriculture", "price": 900, "baseYieldRate": 0.32, "maxLevel": 3 },
+    { "id": "ot_prop_kunisaki_02", "name": "六郷まんざん展望宿", "stationId": "ot_kunisaki", "category": "tourism", "price": 1500, "baseYieldRate": 0.24, "maxLevel": 3 }
+  ]
+}

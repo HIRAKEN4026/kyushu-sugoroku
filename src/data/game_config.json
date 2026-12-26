@@ -1,0 +1,16 @@
+{
+  "startYear": 1,
+  "startMonth": 4,
+  "settlementMonth": 3,
+  "initialMoney": 1000,
+  "goalBonus": {
+    "base": 3000,
+    "perYear": 500
+  },
+  "seasonMonths": {
+    "spring": [4, 5],
+    "summer": [6, 7, 8],
+    "autumn": [9, 10, 11],
+    "winter": [12, 1, 2, 3]
+  }
+}

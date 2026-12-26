@@ -1,0 +1,55 @@
+{
+  "edges": [
+    { "from": "fk_itoshima", "to": "sg_blue_01", "type": "rail", "label": "福岡〜佐賀（筑肥線）" },
+    { "from": "sg_blue_01", "to": "fk_itoshima", "type": "rail", "label": "佐賀〜福岡（筑肥線）" },
+    { "from": "fk_red_09", "to": "sg_red_03", "type": "rail", "label": "福岡〜佐賀（久留米〜鳥栖）" },
+    { "from": "sg_red_03", "to": "fk_red_09", "type": "rail", "label": "佐賀〜福岡（鳥栖〜久留米）" },
+    { "from": "fk_yanagawa", "to": "sg_red_06", "type": "rail", "label": "福岡〜佐賀（有明海ルート）" },
+    { "from": "sg_red_06", "to": "fk_yanagawa", "type": "rail", "label": "佐賀〜福岡（有明海ルート）" },
+
+    { "from": "fk_yukuhashi", "to": "ot_blue_01", "type": "rail", "label": "福岡〜大分（日豊本線）" },
+    { "from": "ot_blue_01", "to": "fk_yukuhashi", "type": "rail", "label": "大分〜福岡（日豊本線）" },
+    { "from": "fk_yellow_07", "to": "ot_blue_06", "type": "rail", "label": "福岡〜大分（久大本線）" },
+    { "from": "ot_blue_06", "to": "fk_yellow_07", "type": "rail", "label": "大分〜福岡（久大本線）" },
+
+    { "from": "fk_itoshima", "to": "ns_sea_08", "type": "sea", "label": "航路（博多・糸島〜壱岐）" },
+    { "from": "ns_sea_08", "to": "fk_itoshima", "type": "sea", "label": "航路（壱岐〜博多・糸島）" },
+    { "from": "sg_karatsu", "to": "ns_sea_01", "type": "sea", "label": "航路（唐津〜壱岐）" },
+    { "from": "ns_sea_01", "to": "sg_karatsu", "type": "sea", "label": "航路（壱岐〜唐津）" },
+    { "from": "sg_imari", "to": "ns_red_01", "type": "rail", "label": "佐賀〜長崎（松浦鉄道）" },
+    { "from": "ns_red_01", "to": "sg_imari", "type": "rail", "label": "長崎〜佐賀（松浦鉄道）" },
+    { "from": "sg_arita", "to": "ns_blue_02", "type": "rail", "label": "佐賀〜長崎（佐世保線）" },
+    { "from": "ns_blue_02", "to": "sg_arita", "type": "rail", "label": "長崎〜佐賀（佐世保線）" },
+    { "from": "sg_kashima", "to": "ns_red_03", "type": "rail", "label": "佐賀〜長崎（長崎本線）" },
+    { "from": "ns_red_03", "to": "sg_kashima", "type": "rail", "label": "長崎〜佐賀（長崎本線）" },
+
+    { "from": "ns_sea_05", "to": "km_sea_01", "type": "sea", "label": "航路（島原〜天草）" },
+    { "from": "km_sea_01", "to": "ns_sea_05", "type": "sea", "label": "航路（天草〜島原）" },
+
+    { "from": "fk_omuta", "to": "km_blue_01", "type": "rail", "label": "福岡〜熊本（鹿児島本線）" },
+    { "from": "km_blue_01", "to": "fk_omuta", "type": "rail", "label": "熊本〜福岡（鹿児島本線）" },
+    { "from": "ot_taketa", "to": "km_blue_04", "type": "rail", "label": "大分〜熊本（豊肥本線）" },
+    { "from": "km_blue_04", "to": "ot_taketa", "type": "rail", "label": "熊本〜大分（豊肥本線）" },
+
+    { "from": "ot_saiki", "to": "mz_blue_01", "type": "rail", "label": "大分〜宮崎（日豊本線）" },
+    { "from": "mz_blue_01", "to": "ot_saiki", "type": "rail", "label": "宮崎〜大分（日豊本線）" },
+    { "from": "km_aso", "to": "mz_blue_03", "type": "rail", "label": "熊本〜宮崎（阿蘇〜高千穂）" },
+    { "from": "mz_blue_03", "to": "km_aso", "type": "rail", "label": "宮崎〜熊本（高千穂〜阿蘇）" },
+    { "from": "km_hitoyoshi", "to": "mz_blue_05", "type": "rail", "label": "熊本〜宮崎（人吉〜えびの）" },
+    { "from": "mz_blue_05", "to": "km_hitoyoshi", "type": "rail", "label": "宮崎〜熊本（えびの〜人吉）" },
+
+    { "from": "km_minamata", "to": "kg_blue_01", "type": "rail", "label": "熊本〜鹿児島（肥薩おれんじ）" },
+    { "from": "kg_blue_01", "to": "km_minamata", "type": "rail", "label": "鹿児島〜熊本（肥薩おれんじ）" },
+    { "from": "km_hitoyoshi", "to": "kg_yellow_01", "type": "rail", "label": "熊本〜鹿児島（肥薩線）" },
+    { "from": "kg_yellow_01", "to": "km_hitoyoshi", "type": "rail", "label": "鹿児島〜熊本（肥薩線）" },
+    { "from": "mz_miyakonojo", "to": "kg_red_02", "type": "rail", "label": "宮崎〜鹿児島（日豊本線）" },
+    { "from": "kg_red_02", "to": "mz_miyakonojo", "type": "rail", "label": "鹿児島〜宮崎（日豊本線）" },
+    { "from": "mz_yellow_03", "to": "kg_yellow_02", "type": "rail", "label": "宮崎〜鹿児島（日南線）" },
+    { "from": "kg_yellow_02", "to": "mz_yellow_03", "type": "rail", "label": "鹿児島〜宮崎（日南線）" },
+
+    { "from": "kg_sea_08", "to": "ok_sea_01", "type": "sea", "label": "航路（奄美〜沖縄）" },
+    { "from": "ok_sea_01", "to": "kg_sea_08", "type": "sea", "label": "航路（沖縄〜奄美）" },
+    { "from": "kg_air_01", "to": "ok_naha", "type": "air", "label": "空路（鹿児島〜那覇）" },
+    { "from": "ok_naha", "to": "kg_air_01", "type": "air", "label": "空路（那覇〜鹿児島）" }
+  ]
+}

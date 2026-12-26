@@ -1,0 +1,68 @@
+{
+  "prefectureCode": "mz",
+  "prefectureName": "宮崎県",
+  "nodes": [
+    { "id": "mz_takachiho", "name": "高千穂", "prefecture": "mz", "type": "property", "x": 1620, "y": 1220, "propertyIds": [] },
+    { "id": "mz_nobeoka", "name": "延岡", "prefecture": "mz", "type": "property", "x": 1920, "y": 1220, "propertyIds": [] },
+    { "id": "mz_hyuga", "name": "日向", "prefecture": "mz", "type": "property", "x": 1920, "y": 1400, "propertyIds": [] },
+    { "id": "mz_miyazaki", "name": "宮崎", "prefecture": "mz", "type": "property", "x": 1820, "y": 1660, "propertyIds": [] },
+    { "id": "mz_nichinan", "name": "日南", "prefecture": "mz", "type": "property", "x": 1720, "y": 1900, "propertyIds": [] },
+    { "id": "mz_miyakonojo", "name": "都城", "prefecture": "mz", "type": "property", "x": 1520, "y": 1720, "propertyIds": [] },
+
+    { "id": "mz_blue_01", "name": "北川", "prefecture": "mz", "type": "blue", "x": 1960, "y": 1080 },
+    { "id": "mz_red_03", "name": "市棚", "prefecture": "mz", "type": "red", "x": 1960, "y": 1150 },
+    { "id": "mz_yellow_02", "name": "日之影", "prefecture": "mz", "type": "yellow", "x": 1770, "y": 1220 },
+    { "id": "mz_blue_03", "name": "高森峠", "prefecture": "mz", "type": "blue", "x": 1480, "y": 1280 },
+    { "id": "mz_red_01", "name": "門川", "prefecture": "mz", "type": "red", "x": 1920, "y": 1310 },
+    { "id": "mz_yellow_01", "name": "高鍋", "prefecture": "mz", "type": "yellow", "x": 1870, "y": 1520 },
+    { "id": "mz_blue_04", "name": "佐土原", "prefecture": "mz", "type": "blue", "x": 1870, "y": 1600 },
+    { "id": "mz_blue_02", "name": "青島", "prefecture": "mz", "type": "blue", "x": 1820, "y": 1780 },
+    { "id": "mz_red_04", "name": "油津", "prefecture": "mz", "type": "red", "x": 1760, "y": 1840 },
+    { "id": "mz_yellow_03", "name": "串間", "prefecture": "mz", "type": "yellow", "x": 1640, "y": 1960 },
+    { "id": "mz_red_02", "name": "清武", "prefecture": "mz", "type": "red", "x": 1660, "y": 1660 },
+    { "id": "mz_card_01", "name": "小林", "prefecture": "mz", "type": "card", "x": 1380, "y": 1660 },
+    { "id": "mz_blue_05", "name": "えびの", "prefecture": "mz", "type": "blue", "x": 1300, "y": 1620 }
+  ],
+  "edges": [
+    { "from": "mz_blue_01", "to": "mz_red_03", "type": "rail" },
+    { "from": "mz_red_03", "to": "mz_blue_01", "type": "rail" },
+    { "from": "mz_red_03", "to": "mz_nobeoka", "type": "rail" },
+    { "from": "mz_nobeoka", "to": "mz_red_03", "type": "rail" },
+
+    { "from": "mz_nobeoka", "to": "mz_yellow_02", "type": "rail" },
+    { "from": "mz_yellow_02", "to": "mz_nobeoka", "type": "rail" },
+    { "from": "mz_yellow_02", "to": "mz_takachiho", "type": "rail" },
+    { "from": "mz_takachiho", "to": "mz_yellow_02", "type": "rail" },
+    { "from": "mz_takachiho", "to": "mz_blue_03", "type": "rail" },
+    { "from": "mz_blue_03", "to": "mz_takachiho", "type": "rail" },
+
+    { "from": "mz_nobeoka", "to": "mz_red_01", "type": "rail" },
+    { "from": "mz_red_01", "to": "mz_nobeoka", "type": "rail" },
+    { "from": "mz_red_01", "to": "mz_hyuga", "type": "rail" },
+    { "from": "mz_hyuga", "to": "mz_red_01", "type": "rail" },
+    { "from": "mz_hyuga", "to": "mz_yellow_01", "type": "rail" },
+    { "from": "mz_yellow_01", "to": "mz_hyuga", "type": "rail" },
+    { "from": "mz_yellow_01", "to": "mz_blue_04", "type": "rail" },
+    { "from": "mz_blue_04", "to": "mz_yellow_01", "type": "rail" },
+    { "from": "mz_blue_04", "to": "mz_miyazaki", "type": "rail" },
+    { "from": "mz_miyazaki", "to": "mz_blue_04", "type": "rail" },
+
+    { "from": "mz_miyazaki", "to": "mz_blue_02", "type": "rail" },
+    { "from": "mz_blue_02", "to": "mz_miyazaki", "type": "rail" },
+    { "from": "mz_blue_02", "to": "mz_red_04", "type": "rail" },
+    { "from": "mz_red_04", "to": "mz_blue_02", "type": "rail" },
+    { "from": "mz_red_04", "to": "mz_nichinan", "type": "rail" },
+    { "from": "mz_nichinan", "to": "mz_red_04", "type": "rail" },
+    { "from": "mz_nichinan", "to": "mz_yellow_03", "type": "rail" },
+    { "from": "mz_yellow_03", "to": "mz_nichinan", "type": "rail" },
+
+    { "from": "mz_miyazaki", "to": "mz_red_02", "type": "rail" },
+    { "from": "mz_red_02", "to": "mz_miyazaki", "type": "rail" },
+    { "from": "mz_red_02", "to": "mz_miyakonojo", "type": "rail" },
+    { "from": "mz_miyakonojo", "to": "mz_red_02", "type": "rail" },
+    { "from": "mz_miyakonojo", "to": "mz_card_01", "type": "rail" },
+    { "from": "mz_card_01", "to": "mz_miyakonojo", "type": "rail" },
+    { "from": "mz_card_01", "to": "mz_blue_05", "type": "rail" },
+    { "from": "mz_blue_05", "to": "mz_card_01", "type": "rail" }
+  ]
+}

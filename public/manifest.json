@@ -1,0 +1,26 @@
+{
+  "name": "九州・沖縄 鉄道すごろく",
+  "short_name": "九州すごろく",
+  "description": "九州・沖縄 全8県と離島をめぐるオリジナル鉄道すごろくゲーム（1〜8人対応）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2796dc",
+  "theme_color": "#2796dc",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

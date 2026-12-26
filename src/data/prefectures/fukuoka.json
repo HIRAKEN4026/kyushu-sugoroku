@@ -1,0 +1,514 @@
+{
+  "prefectureCode": "fk",
+  "prefectureName": "福岡県",
+  "nodes": [
+    {
+      "id": "fk_mojiko",
+      "name": "門司港",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1580,
+      "y": 110,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_kokura",
+      "name": "小倉",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1440,
+      "y": 240,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_yahata",
+      "name": "八幡",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1240,
+      "y": 250,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_yukuhashi",
+      "name": "行橋",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1650,
+      "y": 430,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_iizuka",
+      "name": "飯塚",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1260,
+      "y": 480,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_hakata",
+      "name": "博多",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 920,
+      "y": 450,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_itoshima",
+      "name": "糸島",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 620,
+      "y": 450,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_dazaifu",
+      "name": "太宰府",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 940,
+      "y": 620,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_kurume",
+      "name": "久留米",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 960,
+      "y": 860,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_yanagawa",
+      "name": "柳川",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 760,
+      "y": 1010,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_yame",
+      "name": "八女",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 1165,
+      "y": 995,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_omuta",
+      "name": "大牟田",
+      "prefecture": "fk",
+      "type": "property",
+      "x": 960,
+      "y": 1130,
+      "propertyIds": []
+    },
+    {
+      "id": "fk_blue_01",
+      "name": "門司",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1530,
+      "y": 150
+    },
+    {
+      "id": "fk_red_01",
+      "name": "大里",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1485,
+      "y": 195
+    },
+    {
+      "id": "fk_blue_02",
+      "name": "城野",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1495,
+      "y": 290
+    },
+    {
+      "id": "fk_yellow_01",
+      "name": "下曽根",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 1550,
+      "y": 335
+    },
+    {
+      "id": "fk_red_02",
+      "name": "苅田",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1600,
+      "y": 380
+    },
+    {
+      "id": "fk_red_03",
+      "name": "戸畑",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1375,
+      "y": 240
+    },
+    {
+      "id": "fk_blue_03",
+      "name": "枝光",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1305,
+      "y": 245
+    },
+    {
+      "id": "fk_blue_04",
+      "name": "折尾",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1160,
+      "y": 255
+    },
+    {
+      "id": "fk_yellow_02",
+      "name": "宗像",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 1080,
+      "y": 275
+    },
+    {
+      "id": "fk_card_01",
+      "name": "福津",
+      "prefecture": "fk",
+      "type": "card",
+      "x": 1010,
+      "y": 325
+    },
+    {
+      "id": "fk_red_04",
+      "name": "古賀",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 955,
+      "y": 385
+    },
+    {
+      "id": "fk_red_05",
+      "name": "中間",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1240,
+      "y": 310
+    },
+    {
+      "id": "fk_blue_05",
+      "name": "直方",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1245,
+      "y": 370
+    },
+    {
+      "id": "fk_yellow_03",
+      "name": "小竹",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 1250,
+      "y": 425
+    },
+    {
+      "id": "fk_blue_06",
+      "name": "桂川",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1175,
+      "y": 480
+    },
+    {
+      "id": "fk_red_06",
+      "name": "篠栗",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1090,
+      "y": 470
+    },
+    {
+      "id": "fk_blue_07",
+      "name": "粕屋",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1005,
+      "y": 460
+    },
+    {
+      "id": "fk_blue_08",
+      "name": "天神",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 845,
+      "y": 450
+    },
+    {
+      "id": "fk_yellow_04",
+      "name": "姪浜",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 770,
+      "y": 450
+    },
+    {
+      "id": "fk_red_07",
+      "name": "今宿",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 695,
+      "y": 450
+    },
+    {
+      "id": "fk_blue_09",
+      "name": "春日",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 925,
+      "y": 510
+    },
+    {
+      "id": "fk_red_08",
+      "name": "大野城",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 930,
+      "y": 565
+    },
+    {
+      "id": "fk_yellow_05",
+      "name": "筑紫野",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 945,
+      "y": 680
+    },
+    {
+      "id": "fk_card_02",
+      "name": "筑紫",
+      "prefecture": "fk",
+      "type": "card",
+      "x": 950,
+      "y": 740
+    },
+    {
+      "id": "fk_blue_10",
+      "name": "小郡",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 955,
+      "y": 800
+    },
+    {
+      "id": "fk_blue_11",
+      "name": "大善寺",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 900,
+      "y": 895
+    },
+    {
+      "id": "fk_red_09",
+      "name": "三潴",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 845,
+      "y": 925
+    },
+    {
+      "id": "fk_yellow_06",
+      "name": "大川",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 795,
+      "y": 955
+    },
+    {
+      "id": "fk_blue_12",
+      "name": "みやま",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 825,
+      "y": 1050
+    },
+    {
+      "id": "fk_red_10",
+      "name": "高田",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 895,
+      "y": 1090
+    },
+    {
+      "id": "fk_red_11",
+      "name": "上津",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1015,
+      "y": 890
+    },
+    {
+      "id": "fk_blue_13",
+      "name": "広川",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1065,
+      "y": 925
+    },
+    {
+      "id": "fk_yellow_07",
+      "name": "筑後",
+      "prefecture": "fk",
+      "type": "yellow",
+      "x": 1115,
+      "y": 960
+    },
+    {
+      "id": "fk_blue_14",
+      "name": "立花",
+      "prefecture": "fk",
+      "type": "blue",
+      "x": 1120,
+      "y": 1045
+    },
+    {
+      "id": "fk_card_03",
+      "name": "瀬高",
+      "prefecture": "fk",
+      "type": "card",
+      "x": 1070,
+      "y": 1080
+    },
+    {
+      "id": "fk_red_12",
+      "name": "吉野",
+      "prefecture": "fk",
+      "type": "red",
+      "x": 1015,
+      "y": 1110
+    }
+  ],
+  "edges": [
+    { "from": "fk_mojiko", "to": "fk_blue_01", "type": "rail" },
+    { "from": "fk_blue_01", "to": "fk_mojiko", "type": "rail" },
+    { "from": "fk_blue_01", "to": "fk_red_01", "type": "rail" },
+    { "from": "fk_red_01", "to": "fk_blue_01", "type": "rail" },
+    { "from": "fk_red_01", "to": "fk_kokura", "type": "rail" },
+    { "from": "fk_kokura", "to": "fk_red_01", "type": "rail" },
+
+    { "from": "fk_kokura", "to": "fk_blue_02", "type": "rail" },
+    { "from": "fk_blue_02", "to": "fk_kokura", "type": "rail" },
+    { "from": "fk_blue_02", "to": "fk_yellow_01", "type": "rail" },
+    { "from": "fk_yellow_01", "to": "fk_blue_02", "type": "rail" },
+    { "from": "fk_yellow_01", "to": "fk_red_02", "type": "rail" },
+    { "from": "fk_red_02", "to": "fk_yellow_01", "type": "rail" },
+    { "from": "fk_red_02", "to": "fk_yukuhashi", "type": "rail" },
+    { "from": "fk_yukuhashi", "to": "fk_red_02", "type": "rail" },
+
+    { "from": "fk_kokura", "to": "fk_red_03", "type": "rail" },
+    { "from": "fk_red_03", "to": "fk_kokura", "type": "rail" },
+    { "from": "fk_red_03", "to": "fk_blue_03", "type": "rail" },
+    { "from": "fk_blue_03", "to": "fk_red_03", "type": "rail" },
+    { "from": "fk_blue_03", "to": "fk_yahata", "type": "rail" },
+    { "from": "fk_yahata", "to": "fk_blue_03", "type": "rail" },
+
+    { "from": "fk_yahata", "to": "fk_blue_04", "type": "rail" },
+    { "from": "fk_blue_04", "to": "fk_yahata", "type": "rail" },
+    { "from": "fk_blue_04", "to": "fk_yellow_02", "type": "rail" },
+    { "from": "fk_yellow_02", "to": "fk_blue_04", "type": "rail" },
+    { "from": "fk_yellow_02", "to": "fk_card_01", "type": "rail" },
+    { "from": "fk_card_01", "to": "fk_yellow_02", "type": "rail" },
+    { "from": "fk_card_01", "to": "fk_red_04", "type": "rail" },
+    { "from": "fk_red_04", "to": "fk_card_01", "type": "rail" },
+    { "from": "fk_red_04", "to": "fk_hakata", "type": "rail" },
+    { "from": "fk_hakata", "to": "fk_red_04", "type": "rail" },
+
+    { "from": "fk_yahata", "to": "fk_red_05", "type": "rail" },
+    { "from": "fk_red_05", "to": "fk_yahata", "type": "rail" },
+    { "from": "fk_red_05", "to": "fk_blue_05", "type": "rail" },
+    { "from": "fk_blue_05", "to": "fk_red_05", "type": "rail" },
+    { "from": "fk_blue_05", "to": "fk_yellow_03", "type": "rail" },
+    { "from": "fk_yellow_03", "to": "fk_blue_05", "type": "rail" },
+    { "from": "fk_yellow_03", "to": "fk_iizuka", "type": "rail" },
+    { "from": "fk_iizuka", "to": "fk_yellow_03", "type": "rail" },
+
+    { "from": "fk_iizuka", "to": "fk_blue_06", "type": "rail" },
+    { "from": "fk_blue_06", "to": "fk_iizuka", "type": "rail" },
+    { "from": "fk_blue_06", "to": "fk_red_06", "type": "rail" },
+    { "from": "fk_red_06", "to": "fk_blue_06", "type": "rail" },
+    { "from": "fk_red_06", "to": "fk_blue_07", "type": "rail" },
+    { "from": "fk_blue_07", "to": "fk_red_06", "type": "rail" },
+    { "from": "fk_blue_07", "to": "fk_hakata", "type": "rail" },
+    { "from": "fk_hakata", "to": "fk_blue_07", "type": "rail" },
+
+    { "from": "fk_hakata", "to": "fk_blue_08", "type": "rail" },
+    { "from": "fk_blue_08", "to": "fk_hakata", "type": "rail" },
+    { "from": "fk_blue_08", "to": "fk_yellow_04", "type": "rail" },
+    { "from": "fk_yellow_04", "to": "fk_blue_08", "type": "rail" },
+    { "from": "fk_yellow_04", "to": "fk_red_07", "type": "rail" },
+    { "from": "fk_red_07", "to": "fk_yellow_04", "type": "rail" },
+    { "from": "fk_red_07", "to": "fk_itoshima", "type": "rail" },
+    { "from": "fk_itoshima", "to": "fk_red_07", "type": "rail" },
+
+    { "from": "fk_hakata", "to": "fk_blue_09", "type": "rail" },
+    { "from": "fk_blue_09", "to": "fk_hakata", "type": "rail" },
+    { "from": "fk_blue_09", "to": "fk_red_08", "type": "rail" },
+    { "from": "fk_red_08", "to": "fk_blue_09", "type": "rail" },
+    { "from": "fk_red_08", "to": "fk_dazaifu", "type": "rail" },
+    { "from": "fk_dazaifu", "to": "fk_red_08", "type": "rail" },
+
+    { "from": "fk_dazaifu", "to": "fk_yellow_05", "type": "rail" },
+    { "from": "fk_yellow_05", "to": "fk_dazaifu", "type": "rail" },
+    { "from": "fk_yellow_05", "to": "fk_card_02", "type": "rail" },
+    { "from": "fk_card_02", "to": "fk_yellow_05", "type": "rail" },
+    { "from": "fk_card_02", "to": "fk_blue_10", "type": "rail" },
+    { "from": "fk_blue_10", "to": "fk_card_02", "type": "rail" },
+    { "from": "fk_blue_10", "to": "fk_kurume", "type": "rail" },
+    { "from": "fk_kurume", "to": "fk_blue_10", "type": "rail" },
+
+    { "from": "fk_kurume", "to": "fk_blue_11", "type": "rail" },
+    { "from": "fk_blue_11", "to": "fk_kurume", "type": "rail" },
+    { "from": "fk_blue_11", "to": "fk_red_09", "type": "rail" },
+    { "from": "fk_red_09", "to": "fk_blue_11", "type": "rail" },
+    { "from": "fk_red_09", "to": "fk_yellow_06", "type": "rail" },
+    { "from": "fk_yellow_06", "to": "fk_red_09", "type": "rail" },
+    { "from": "fk_yellow_06", "to": "fk_yanagawa", "type": "rail" },
+    { "from": "fk_yanagawa", "to": "fk_yellow_06", "type": "rail" },
+
+    { "from": "fk_yanagawa", "to": "fk_blue_12", "type": "rail" },
+    { "from": "fk_blue_12", "to": "fk_yanagawa", "type": "rail" },
+    { "from": "fk_blue_12", "to": "fk_red_10", "type": "rail" },
+    { "from": "fk_red_10", "to": "fk_blue_12", "type": "rail" },
+    { "from": "fk_red_10", "to": "fk_omuta", "type": "rail" },
+    { "from": "fk_omuta", "to": "fk_red_10", "type": "rail" },
+
+    { "from": "fk_kurume", "to": "fk_red_11", "type": "rail" },
+    { "from": "fk_red_11", "to": "fk_kurume", "type": "rail" },
+    { "from": "fk_red_11", "to": "fk_blue_13", "type": "rail" },
+    { "from": "fk_blue_13", "to": "fk_red_11", "type": "rail" },
+    { "from": "fk_blue_13", "to": "fk_yellow_07", "type": "rail" },
+    { "from": "fk_yellow_07", "to": "fk_blue_13", "type": "rail" },
+    { "from": "fk_yellow_07", "to": "fk_yame", "type": "rail" },
+    { "from": "fk_yame", "to": "fk_yellow_07", "type": "rail" },
+
+    { "from": "fk_yame", "to": "fk_blue_14", "type": "rail" },
+    { "from": "fk_blue_14", "to": "fk_yame", "type": "rail" },
+    { "from": "fk_blue_14", "to": "fk_card_03", "type": "rail" },
+    { "from": "fk_card_03", "to": "fk_blue_14", "type": "rail" },
+    { "from": "fk_card_03", "to": "fk_red_12", "type": "rail" },
+    { "from": "fk_red_12", "to": "fk_card_03", "type": "rail" },
+    { "from": "fk_red_12", "to": "fk_omuta", "type": "rail" },
+    { "from": "fk_omuta", "to": "fk_red_12", "type": "rail" }
+  ]
+}

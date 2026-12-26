@@ -1,0 +1,109 @@
+{
+  "maxHandSize": 8,
+  "cards": [
+    {
+      "id": "card_quick_2",
+      "name": "きゅうこう券",
+      "category": "move",
+      "description": "サイコロ2この合計で一気に進めます。",
+      "price": 600,
+      "rarity": 2,
+      "effect": { "kind": "multi_dice", "diceCount": 2 }
+    },
+    {
+      "id": "card_quick_3",
+      "name": "とっきゅう券",
+      "category": "move",
+      "description": "サイコロ3この合計でぶっ飛べます。",
+      "price": 1500,
+      "rarity": 4,
+      "effect": { "kind": "multi_dice", "diceCount": 3 }
+    },
+    {
+      "id": "card_step_1",
+      "name": "ぴたっと1歩券",
+      "category": "move",
+      "description": "好きな方向へ1マスだけ確実に進めます。",
+      "price": 500,
+      "rarity": 2,
+      "effect": { "kind": "exact_steps", "steps": 1 }
+    },
+    {
+      "id": "card_step_2",
+      "name": "ぴたっと2歩券",
+      "category": "move",
+      "description": "好きな方向へ2マスだけ確実に進めます。",
+      "price": 700,
+      "rarity": 2,
+      "effect": { "kind": "exact_steps", "steps": 2 }
+    },
+    {
+      "id": "card_step_3",
+      "name": "ぴたっと3歩券",
+      "category": "move",
+      "description": "好きな方向へ3マスだけ確実に進めます。",
+      "price": 900,
+      "rarity": 3,
+      "effect": { "kind": "exact_steps", "steps": 3 }
+    },
+    {
+      "id": "card_home_hakata",
+      "name": "はかた帰郷券",
+      "category": "move",
+      "description": "博多駅へ一気に移動します。",
+      "price": 800,
+      "rarity": 2,
+      "effect": { "kind": "warp_station", "stationId": "fk_hakata" }
+    },
+    {
+      "id": "card_warp_goal",
+      "name": "ひょうたんワープ券",
+      "category": "move",
+      "description": "目的地の近く（1〜4マス）の駅へ飛びます。",
+      "rarity": 4,
+      "effect": { "kind": "warp_near_goal", "maxDistance": 4 }
+    },
+    {
+      "id": "card_bonus_s",
+      "name": "おこづかい袋",
+      "category": "money",
+      "description": "使うと 500万円 もらえます。",
+      "rarity": 1,
+      "effect": { "kind": "gain_money", "amount": 500 }
+    },
+    {
+      "id": "card_bonus_m",
+      "name": "大入りぶくろ",
+      "category": "money",
+      "description": "使うと 1,500万円 もらえます。",
+      "rarity": 3,
+      "effect": { "kind": "gain_money", "amount": 1500 }
+    },
+    {
+      "id": "card_bonus_l",
+      "name": "おうごん切符",
+      "category": "money",
+      "description": "使うと 3,000万円 もらえます！",
+      "rarity": 5,
+      "effect": { "kind": "gain_money", "amount": 3000 }
+    },
+    {
+      "id": "card_dice_plus",
+      "name": "追い風ブースト券",
+      "category": "event",
+      "description": "次に振るサイコロの出目が +2 されます。",
+      "price": 400,
+      "rarity": 1,
+      "effect": { "kind": "next_dice_bonus", "bonus": 2 }
+    },
+    {
+      "id": "card_shuffle_goal",
+      "name": "目的地チェンジ券",
+      "category": "event",
+      "description": "目的地を別の物件駅に変更します。",
+      "price": 600,
+      "rarity": 2,
+      "effect": { "kind": "shuffle_goal" }
+    }
+  ]
+}

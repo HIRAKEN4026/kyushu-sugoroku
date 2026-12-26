@@ -1,0 +1,12 @@
+# 依存パッケージ
+node_modules/
+
+# ビルド成果物
+dist/
+dist-ssr/
+
+# ローカル環境・ログ
+*.local
+*.log
+.DS_Store
+Thumbs.db

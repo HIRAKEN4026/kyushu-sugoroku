@@ -1,0 +1,71 @@
+{
+  "prefectureCode": "ok",
+  "prefectureName": "沖縄県",
+  "nodes": [
+    { "id": "ok_motobu", "name": "本部", "prefecture": "ok", "type": "property", "x": 620, "y": 2440, "propertyIds": [] },
+    { "id": "ok_nago", "name": "名護", "prefecture": "ok", "type": "property", "x": 560, "y": 2480, "propertyIds": [] },
+    { "id": "ok_chatan", "name": "北谷", "prefecture": "ok", "type": "property", "x": 560, "y": 2580, "propertyIds": [] },
+    { "id": "ok_naha", "name": "那覇", "prefecture": "ok", "type": "property", "x": 500, "y": 2640, "propertyIds": [] },
+    { "id": "ok_itoman", "name": "糸満", "prefecture": "ok", "type": "property", "x": 500, "y": 2740, "propertyIds": [] },
+    { "id": "ok_miyako", "name": "宮古島", "prefecture": "ok", "type": "property", "x": 260, "y": 2680, "propertyIds": [] },
+    { "id": "ok_ishigaki", "name": "石垣島", "prefecture": "ok", "type": "property", "x": 80, "y": 2740, "propertyIds": [] },
+
+    { "id": "ok_red_01", "name": "今帰仁", "prefecture": "ok", "type": "red", "x": 560, "y": 2440 },
+    { "id": "ok_yellow_01", "name": "恩納", "prefecture": "ok", "type": "yellow", "x": 560, "y": 2520 },
+    { "id": "ok_blue_02", "name": "読谷", "prefecture": "ok", "type": "blue", "x": 560, "y": 2550 },
+    { "id": "ok_blue_01", "name": "浦添", "prefecture": "ok", "type": "blue", "x": 560, "y": 2620 },
+    { "id": "ok_card_01", "name": "豊見城", "prefecture": "ok", "type": "card", "x": 500, "y": 2690 },
+    { "id": "ok_blue_03", "name": "金武", "prefecture": "ok", "type": "blue", "x": 660, "y": 2520 },
+    { "id": "ok_red_02", "name": "うるま", "prefecture": "ok", "type": "red", "x": 660, "y": 2590 },
+    { "id": "ok_yellow_02", "name": "与那原", "prefecture": "ok", "type": "yellow", "x": 600, "y": 2640 },
+
+    { "id": "ok_sea_01", "name": "与論沖", "prefecture": "ok", "type": "blue", "x": 680, "y": 2400 },
+    { "id": "ok_sea_02", "name": "慶良間沖", "prefecture": "ok", "type": "blue", "x": 400, "y": 2660 },
+    { "id": "ok_sea_03", "name": "宮古海峡", "prefecture": "ok", "type": "yellow", "x": 320, "y": 2680 },
+    { "id": "ok_sea_04", "name": "多良間沖", "prefecture": "ok", "type": "red", "x": 160, "y": 2710 }
+  ],
+  "edges": [
+    { "from": "ok_sea_01", "to": "ok_motobu", "type": "sea", "label": "航路（奄美〜沖縄）" },
+    { "from": "ok_motobu", "to": "ok_sea_01", "type": "sea", "label": "航路（沖縄〜奄美）" },
+    { "from": "ok_motobu", "to": "ok_red_01", "type": "rail" },
+    { "from": "ok_red_01", "to": "ok_motobu", "type": "rail" },
+    { "from": "ok_red_01", "to": "ok_nago", "type": "rail" },
+    { "from": "ok_nago", "to": "ok_red_01", "type": "rail" },
+    { "from": "ok_nago", "to": "ok_yellow_01", "type": "rail" },
+    { "from": "ok_yellow_01", "to": "ok_nago", "type": "rail" },
+    { "from": "ok_yellow_01", "to": "ok_blue_02", "type": "rail" },
+    { "from": "ok_blue_02", "to": "ok_yellow_01", "type": "rail" },
+    { "from": "ok_blue_02", "to": "ok_chatan", "type": "rail" },
+    { "from": "ok_chatan", "to": "ok_blue_02", "type": "rail" },
+    { "from": "ok_chatan", "to": "ok_blue_01", "type": "rail" },
+    { "from": "ok_blue_01", "to": "ok_chatan", "type": "rail" },
+    { "from": "ok_blue_01", "to": "ok_naha", "type": "rail" },
+    { "from": "ok_naha", "to": "ok_blue_01", "type": "rail" },
+
+    { "from": "ok_nago", "to": "ok_blue_03", "type": "rail" },
+    { "from": "ok_blue_03", "to": "ok_nago", "type": "rail" },
+    { "from": "ok_blue_03", "to": "ok_red_02", "type": "rail" },
+    { "from": "ok_red_02", "to": "ok_blue_03", "type": "rail" },
+    { "from": "ok_red_02", "to": "ok_yellow_02", "type": "rail" },
+    { "from": "ok_yellow_02", "to": "ok_red_02", "type": "rail" },
+    { "from": "ok_yellow_02", "to": "ok_naha", "type": "rail" },
+    { "from": "ok_naha", "to": "ok_yellow_02", "type": "rail" },
+
+    { "from": "ok_naha", "to": "ok_card_01", "type": "rail" },
+    { "from": "ok_card_01", "to": "ok_naha", "type": "rail" },
+    { "from": "ok_card_01", "to": "ok_itoman", "type": "rail" },
+    { "from": "ok_itoman", "to": "ok_card_01", "type": "rail" },
+
+    { "from": "ok_naha", "to": "ok_sea_02", "type": "sea", "label": "航路（那覇〜宮古島）" },
+    { "from": "ok_sea_02", "to": "ok_naha", "type": "sea", "label": "航路（宮古島〜那覇）" },
+    { "from": "ok_sea_02", "to": "ok_sea_03", "type": "sea", "label": "航路（那覇〜宮古島）" },
+    { "from": "ok_sea_03", "to": "ok_sea_02", "type": "sea", "label": "航路（宮古島〜那覇）" },
+    { "from": "ok_sea_03", "to": "ok_miyako", "type": "sea", "label": "航路（那覇〜宮古島）" },
+    { "from": "ok_miyako", "to": "ok_sea_03", "type": "sea", "label": "航路（宮古島〜那覇）" },
+
+    { "from": "ok_miyako", "to": "ok_sea_04", "type": "sea", "label": "航路（宮古島〜石垣島）" },
+    { "from": "ok_sea_04", "to": "ok_miyako", "type": "sea", "label": "航路（石垣島〜宮古島）" },
+    { "from": "ok_sea_04", "to": "ok_ishigaki", "type": "sea", "label": "航路（宮古島〜石垣島）" },
+    { "from": "ok_ishigaki", "to": "ok_sea_04", "type": "sea", "label": "航路（石垣島〜宮古島）" }
+  ]
+}
